@@ -7,6 +7,22 @@
       "email": "ana.zecns@gmail.com",
       "platforms": [
         {
+          "name": "MAX1000 RISC-V Boards",
+          "architecture": "riscv",
+          "version": "0.2.0",
+          "category": "Contributed",
+          "url": "https://github.com/AnaZec/MAX1000-RISC-V-Arduino-installation/releases/download/v0.2.0/max1000-riscv-0.2.0.tar.gz",
+          "archiveFileName": "max1000-riscv-0.2.0.tar.gz",
+          "checksum": "SHA-256:fb48bb23a4b1e9b4b7f1ef29cde4773a18ffb010c87fa314a324dea7a2e9df3a",
+          "size": "28676",
+          "boards": [
+            {
+              "name": "MAX1000"
+            }
+          ],
+          "toolsDependencies": []
+        },
+        {
           "name": "max1000",
           "architecture": "riscv",
           "version": "0.1.0",
@@ -16,12 +32,14 @@
           "checksum": "SHA-256:f5769ee9c421385cd634b6a8f027b4dc358227e283737204fb3d8f384c964c2e",
           "size": 42487116,
           "boards": [
-            {"name": "MAX1000 RISC-V"}
+            {
+              "name": "MAX1000 RISC-V"
+            }
           ],
           "toolsDependencies": []
         }
       ],
-      "tools":[]
+      "tools": []
     }
   ]
 }
